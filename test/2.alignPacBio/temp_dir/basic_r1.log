@@ -1,0 +1,62 @@
+Note: /data/zhangyu/anaconda3/envs/tapis/bin/gmap.avx512 does not exist.  For faster speed, may want to compile package on an AVX512 machine
+Note: /data/zhangyu/anaconda3/envs/tapis/bin/gmap.avx2 does not exist.  For faster speed, may want to compile package on an AVX2 machine
+GMAP version 2021-08-25 called with args: /data/zhangyu/anaconda3/envs/tapis/bin/gmap.sse42 -D /data/zhangyu/genome/ENSEMBLE/gmapIndex/hg38_gmapIndex -d hg38_gmapIndex --no-chimeras --cross-species --expand-offsets 1 -B 5 -K 8000 -f samse -n 1 -t 10
+Note: --expand-offsets flag is no longer supported.  With the latest algorithms, it doesn't improve speed much.  Ignoring this flagNote: Batch mode 5 is now the same as batch mode 4.
+Note: -n 1 will not report chimeric alignments.  If you want a single alignment plus chimeras, use -n 0 instead.
+Checking compiler assumptions for SSE2: 6B8B4567 327B23C6 xor=59F066A1
+Checking compiler assumptions for SSE4.1: -103 -58 max=198 => compiler zero extends
+Checking compiler options for SSE4.2: 6B8B4567 __builtin_clz=1 __builtin_ctz=0 _mm_popcnt_u32=17 __builtin_popcount=17 
+Finished checking compiler assumptions
+Reading from stdin
+Allocating memory for compressed genome (oligos)...done (1,162,406,528 bytes, 0.77 sec)
+Looking for genome hg38_gmapIndex in directory /data/zhangyu/genome/ENSEMBLE/gmapIndex/hg38_gmapIndex
+Looking for index files in directory /data/zhangyu/genome/ENSEMBLE/gmapIndex/hg38_gmapIndex
+  Pointers file is hg38_gmapIndex.ref153offsets64meta
+  Offsets file is hg38_gmapIndex.ref153offsets64strm
+  Positions file is hg38_gmapIndex.ref153positions
+Offsets compression type: bitpack64
+Allocating memory for ref offset pointers, kmer 15, interval 3...done (134,217,744 bytes, 0.09 sec)
+Allocating memory for ref offsets, kmer 15, interval 3...done (471,177,856 bytes, 0.31 sec)
+Allocating memory for ref positions, kmer 15, interval 3...done (3,931,481,340 bytes, 1.89 sec)
+Starting alignment
+No paths found for HISEQ:1287:HKCG7BCX3:1:1107:1860:58204
+No paths found for HISEQ:1287:HKCG7BCX3:1:1104:6341:30679
+No paths found for HISEQ:1287:HKCG7BCX3:1:1101:2210:80994
+No paths found for HISEQ:1287:HKCG7BCX3:1:1104:17360:92325
+No paths found for HISEQ:1287:HKCG7BCX3:1:1104:19469:49299
+No paths found for HISEQ:1287:HKCG7BCX3:1:1111:17221:29186
+No paths found for HISEQ:1287:HKCG7BCX3:1:1105:17882:93265
+No paths found for HISEQ:1287:HKCG7BCX3:1:1109:8674:68396
+No paths found for HISEQ:1287:HKCG7BCX3:1:1101:17537:44867
+No paths found for HISEQ:1287:HKCG7BCX3:1:1113:10231:17490
+No paths found for HISEQ:1287:HKCG7BCX3:1:1103:8637:16349
+No paths found for HISEQ:1287:HKCG7BCX3:1:1101:4683:89210
+No paths found for HISEQ:1287:HKCG7BCX3:1:1106:3630:89876
+No paths found for HISEQ:1287:HKCG7BCX3:1:1113:14335:17945
+No paths found for HISEQ:1287:HKCG7BCX3:1:1109:16615:94483
+No paths found for HISEQ:1287:HKCG7BCX3:1:1104:18522:49716
+No paths found for HISEQ:1287:HKCG7BCX3:1:1105:4855:90801
+No paths found for HISEQ:1287:HKCG7BCX3:1:1111:12413:73691
+No paths found for HISEQ:1287:HKCG7BCX3:1:1105:18881:3194
+No paths found for HISEQ:1287:HKCG7BCX3:1:1102:10733:30772
+No paths found for HISEQ:1287:HKCG7BCX3:1:1107:4601:40530
+No paths found for HISEQ:1287:HKCG7BCX3:1:1107:14293:7846
+No paths found for HISEQ:1287:HKCG7BCX3:1:1103:18205:36615
+No paths found for HISEQ:1287:HKCG7BCX3:1:1110:15390:82194
+No paths found for HISEQ:1287:HKCG7BCX3:1:1103:5067:31391
+No paths found for HISEQ:1287:HKCG7BCX3:1:1111:12386:2800
+No paths found for HISEQ:1287:HKCG7BCX3:1:1110:6060:11539
+No paths found for HISEQ:1287:HKCG7BCX3:1:1102:2151:27038
+No paths found for HISEQ:1287:HKCG7BCX3:1:1113:12639:55852
+No paths found for HISEQ:1287:HKCG7BCX3:1:1108:8254:2755
+No paths found for HISEQ:1287:HKCG7BCX3:1:1112:2587:100492
+No paths found for HISEQ:1287:HKCG7BCX3:1:1102:9585:100704
+No paths found for HISEQ:1287:HKCG7BCX3:1:1111:16109:44469
+No paths found for HISEQ:1287:HKCG7BCX3:1:1113:7666:2593
+No paths found for HISEQ:1287:HKCG7BCX3:1:1106:11025:52034
+No paths found for HISEQ:1287:HKCG7BCX3:1:1113:18738:100133
+No paths found for HISEQ:1287:HKCG7BCX3:1:1103:15351:81695
+No paths found for HISEQ:1287:HKCG7BCX3:1:1110:14044:71768
+No paths found for HISEQ:1287:HKCG7BCX3:1:1112:4319:69595
+No paths found for HISEQ:1287:HKCG7BCX3:1:1102:8208:11491
+Processed 268 queries in 5.94 seconds (45.12 queries/sec)

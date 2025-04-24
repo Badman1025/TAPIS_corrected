@@ -1,0 +1,22 @@
+Note: /data/zhangyu/anaconda3/envs/tapis/bin/gmap.avx512 does not exist.  For faster speed, may want to compile package on an AVX512 machine
+Note: /data/zhangyu/anaconda3/envs/tapis/bin/gmap.avx2 does not exist.  For faster speed, may want to compile package on an AVX2 machine
+GMAP version 2021-08-25 called with args: /data/zhangyu/anaconda3/envs/tapis/bin/gmap.sse42 -D /data/zhangyu/genome/ENSEMBLE/gmapIndex/hg38_gmapIndex -d hg38_gmapIndex --no-chimeras --cross-species --expand-offsets 1 -B 5 -K 8000 -f samse -n 1 -t 10
+Note: --expand-offsets flag is no longer supported.  With the latest algorithms, it doesn't improve speed much.  Ignoring this flagNote: Batch mode 5 is now the same as batch mode 4.
+Note: -n 1 will not report chimeric alignments.  If you want a single alignment plus chimeras, use -n 0 instead.
+Checking compiler assumptions for SSE2: 6B8B4567 327B23C6 xor=59F066A1
+Checking compiler assumptions for SSE4.1: -103 -58 max=198 => compiler zero extends
+Checking compiler options for SSE4.2: 6B8B4567 __builtin_clz=1 __builtin_ctz=0 _mm_popcnt_u32=17 __builtin_popcount=17 
+Finished checking compiler assumptions
+Reading from stdin
+Allocating memory for compressed genome (oligos)...done (1,162,406,528 bytes, 0.69 sec)
+Looking for genome hg38_gmapIndex in directory /data/zhangyu/genome/ENSEMBLE/gmapIndex/hg38_gmapIndex
+Looking for index files in directory /data/zhangyu/genome/ENSEMBLE/gmapIndex/hg38_gmapIndex
+  Pointers file is hg38_gmapIndex.ref153offsets64meta
+  Offsets file is hg38_gmapIndex.ref153offsets64strm
+  Positions file is hg38_gmapIndex.ref153positions
+Offsets compression type: bitpack64
+Allocating memory for ref offset pointers, kmer 15, interval 3...done (134,217,744 bytes, 0.09 sec)
+Allocating memory for ref offsets, kmer 15, interval 3...done (471,177,856 bytes, 0.31 sec)
+Allocating memory for ref positions, kmer 15, interval 3...done (3,931,481,340 bytes, 1.89 sec)
+Starting alignment
+Processed 58 queries in 1.20 seconds (48.33 queries/sec)
