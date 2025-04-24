@@ -91,7 +91,7 @@ optional arguments:
 ## 3.test
 The alignment process using GMAP takes a particularly long time, so a smaller `basic.reads.1.fa` file is used as a [test](https://github.com/Badman1025/TAPIS_corrected/tree/main/test) reference.
 ```
-tree ./2.alignPacBio #alignPacBio_correction.py运行结果
+tree ./2.alignPacBio #result of alignPacBio_correction
 ./2.alignPacBio
 ├── aligned.bam
 └── temp_dir
@@ -114,7 +114,7 @@ tree ./2.alignPacBio #alignPacBio_correction.py运行结果
     ├── basic_unaligned_r2.fa
     ├── basic_unaligned_r3.fa
 
-tree ./TAPIS_result  #result of run_tapis.py
+tree ./TAPIS_result  #result of tapis
 ./TAPIS_result/
 ├── assembled.gtf
 ├── AS_statistics.txt
