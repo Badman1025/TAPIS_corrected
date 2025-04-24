@@ -1,8 +1,8 @@
 #!/bin/bash
 
 # 定义输入和输出目录
-input_dir="/data/zhangyu/数据/LR/TAPIS/1.fq_processed"
-output_dir="/data/zhangyu/数据/LR/TAPIS/1.fq_processed/fasta"
+input_dir="/data/数据/LR/TAPIS/1.fq_processed"
+output_dir="/data/数据/LR/TAPIS/1.fq_processed/fasta"
 
 # 确保输出目录存在
 mkdir -p "$output_dir"
