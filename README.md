@@ -131,8 +131,8 @@ tree ./TAPIS_result  #result of tapis
 │   └── ENSG00000125991.png
 └── polyA_summary.csv
 ```
-## [4.batch_tapis]
-After resolving various issues, it was found that the starting point is the GMAP alignment. Both `.fq` and `.fa` files can be input into GMAP. Therefore, `alignPacBio_correction.py` can run normally with `.fq` input. If necessary, use the `[1.fqToFasta.sh]()` script to convert `.fq` files to `.fa` files.
+## [4.batch_tapis](https://github.com/Badman1025/TAPIS_corrected/blob/main/batch_tapis.sh)
+After resolving various issues, it was found that the starting point is the GMAP alignment. Both `.fq` and `.fa` files can be input into GMAP. Therefore, `alignPacBio_correction.py` can run normally with `.fq` input. If necessary, use the [1.fqToFasta.sh](https://github.com/Badman1025/TAPIS_corrected/blob/main/1.fqToFasta.sh) script to convert `.fq` files to `.fa` files.
 
 
 
