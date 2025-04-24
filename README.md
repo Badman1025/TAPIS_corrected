@@ -3,7 +3,7 @@ The script `alignPacBio_correction.py` aligns full-length transcripts to the gen
 
 ## 1.alignPacBio_correction.py
 ```
-python alignPacBio_correction.py -h
+python2 alignPacBio_correction.py -h
 usage: alignPacBio_correction.py [-h] [-v] [-i ITERATIONS] [-e EDR] [-o OUTDIR] [-p PROCS] [-K MAXINTRON]
                                  indexesDir indexName reference fasta
 
@@ -28,3 +28,89 @@ optional arguments:
   -K MAXINTRON, --maxIntron MAXINTRON
                         Maximum intron length for gmap, default=8000
 ```
+## 2.run_tapis.py
+```
+python run_tapis.py -h
+
+usage: run_tapis.py [-h] [-v] [-p] [-o OUTDIR] [-t TRIMMAX] [-w W]
+
+                    [-m MINDIST] [-s MINSUPPORT]
+
+                    geneModel bamfile
+
+
+
+Assemble transcripts from PacBio alignments
+
+
+
+positional arguments:
+
+  geneModel             Gene models annotation file (GFF/GTF)
+
+  bamfile               Aligned reads file (sorted and indexed)
+
+
+
+optional arguments:
+
+  -h, --help            show this help message and exit
+
+  -v, --verbose         Verbose mode
+
+  -p, --plot            Plot novel gene graphs and poly(A) figures, default is
+
+                        no plotting
+
+  -o OUTDIR, --outdir OUTDIR
+
+                        Output directory for TAPIS results, default=tapis_out
+
+  -t TRIMMAX, --trimMax TRIMMAX
+
+                        Maximum length of read trimming to tolerate on 3' end
+
+                        of reads, default=5
+
+  -w W, --w W           Width of peaks when searching for poly(A) sites,
+
+                        default=5
+
+  -m MINDIST, --minDist MINDIST
+
+                        Minimum distance between any two poly(A) sites,
+
+                        default=20
+
+  -s MINSUPPORT, --minSupport MINSUPPORT
+
+                        Minimum number of trusted reads supporting a poly-A
+
+                        site, default=2
+```
+## 3.test
+'[test_data](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html)'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
