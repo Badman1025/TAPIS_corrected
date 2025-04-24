@@ -1,14 +1,14 @@
 #!/bin/bash
 
 # 定义输入文件夹和输出文件夹
-input_folder="/data/zhangyu/数据/LR/TAPIS/1.fq_processed/fasta"
-output_folder="/data/zhangyu/数据/LR/TAPIS/2.alignPacBio_batch"
-sample_list="/data/zhangyu/数据/LR/TAPIS/1.fq_processed/sampleID.txt"
+input_folder="/data/数据/LR/TAPIS/1.fq_processed/fasta"
+output_folder="/data/数据/LR/TAPIS/2.alignPacBio_batch"
+sample_list="/data/数据/LR/TAPIS/1.fq_processed/sampleID.txt"
 
 # 定义其他参数
-gmap_index="/data/zhangyu/genome/ENSEMBLE/gmapIndex/hg38_gmapIndex"
-genome_fa="/data/zhangyu/genome/ENSEMBLE/Homo_sapiens.GRCh38.dna.primary_assembly.fa"
-gtf_file="/data/zhangyu/genome/ENSEMBLE/Homo_sapiens.GRCh38.112.gtf"
+gmap_index="/data/genome/ENSEMBLE/gmapIndex/hg38_gmapIndex"
+genome_fa="/data/genome/ENSEMBLE/Homo_sapiens.GRCh38.dna.primary_assembly.fa"
+gtf_file="/data/genome/ENSEMBLE/Homo_sapiens.GRCh38.112.gtf"
 threads=10
 
 # 确保输出文件夹存在
