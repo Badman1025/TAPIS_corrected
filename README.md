@@ -1,5 +1,5 @@
 # TAPIS_corrected
-The script `alignPacBio_correction.py` aligns full-length transcripts to the genome based on GMAP. It calls `cleanAlignments.py` (to remove failed alignment segments) and `convertSam.py` (which uses `samtools` for format conversion, sorting, and indexing). The resulting `aligned.bam` file is then input into `run_tapis.py` for analysis of alternative splicing and alternative polyadenylation (APA). However, during actual operation, `alignPacBio.py` encountered issues such as failed script calls and broken pipe errors. Therefore, the script was modified and renamed to `alignPacBio_correction.py`, which can also accept `.fq` files as input.
+The script `alignPacBio_correction.py` aligns full-length transcripts to the genome based on GMAP. It calls `cleanAlignments.py` (to remove failed alignment segments) and `convertSam.py` (which uses `samtools` for format conversion, sorting, and indexing). The resulting `aligned.bam` file is then input into `run_tapis.py` for analysis of alternative splicing and alternative polyadenylation (APA). However, during actual operation, `alignPacBio.py` encountered issues such as failed script calls and broken pipe errors. Therefore, the script was modified and renamed to `alignPacBio_correction.py`, which can also accept `fq` files as input.
 
 ## 1.alignPacBio_correction.py
 ```
@@ -132,7 +132,7 @@ tree ./TAPIS_result  #result of tapis
 └── polyA_summary.csv
 ```
 ## [4.batch_tapis](https://github.com/Badman1025/TAPIS_corrected/blob/main/batch_tapis.sh)
-After resolving various issues, it was found that the starting point is the GMAP alignment. Both `.fq` and `.fa` files can be input into GMAP. Therefore, `alignPacBio_correction.py` can run normally with `.fq` input. If necessary, use the [1.fqToFasta.sh](https://github.com/Badman1025/TAPIS_corrected/blob/main/1.fqToFasta.sh) script to convert `.fq` files to `.fa` files.
+After resolving various issues, it was found that the starting point is the GMAP alignment. Both `fq` and `fa` files can be input into GMAP. Therefore, `alignPacBio_correction.py` can run normally with `fq` input. If necessary, use the [1.fqToFasta.sh](https://github.com/Badman1025/TAPIS_corrected/blob/main/1.fqToFasta.sh) script to convert `fq` files to `fa` files.
 
 
 
