@@ -75,7 +75,7 @@ def main():
     gmapIn = args.fasta
 
     # Command templates
-    GMAP = '%s | /data/zhangyu/anaconda3/envs/tapis/bin/gmap -D %s -d %s --no-chimeras --cross-species --expand-offsets 1 -B 5 -K %s -f samse -n 1 -t %d > %s 2> %s'
+    GMAP = '%s | /data/anaconda3/envs/tapis/bin/gmap -D %s -d %s --no-chimeras --cross-species --expand-offsets 1 -B 5 -K %s -f samse -n 1 -t %d > %s 2> %s'
     CONVERT = './convertSam.py %s'
     CLEAN = './cleanAlignments.py -e %f -t %d -f %s -j %s -s %s -u %s -r %s %s %s'
 
