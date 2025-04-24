@@ -30,7 +30,7 @@ optional arguments:
 ```
 ## 2.run_tapis.py
 ```
-python run_tapis.py -h
+python2 run_tapis.py -h
 
 usage: run_tapis.py [-h] [-v] [-p] [-o OUTDIR] [-t TRIMMAX] [-w W]
 
@@ -89,7 +89,7 @@ optional arguments:
                         site, default=2
 ```
 ## 3.test
-'[test_data](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html)'
+[test_data](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html)
 
 
 
