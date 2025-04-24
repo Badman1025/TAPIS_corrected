@@ -1,4 +1,4 @@
-#!/data/zhangyu/anaconda3/envs/tapis/bin/python2
+#!/data/anaconda3/envs/tapis/bin/python2
 
 #
 #    Convert SAM to indexed, sorted BAM file with headers
