@@ -89,7 +89,48 @@ optional arguments:
                         site, default=2
 ```
 ## 3.test
-[test_data](https://mamba.readthedocs.io/en/latest/user_guide/mamba.html)
+The alignment process using GMAP takes a particularly long time, so a smaller `basic.reads.1.fa` file is used as a [test](https://github.com/Badman1025/TAPIS_corrected/tree/main/test) reference.
+```
+tree ./2.alignPacBio #alignPacBio_correction.py运行结果
+./2.alignPacBio
+├── aligned.bam
+└── temp_dir
+    ├── basic_filtered_r1.fa
+    ├── basic_filtered_r2.fa
+    ├── basic_filtered_r3.fa
+    ├── basic_fixed_r1.bam
+    ├── basic_fixed_r1.fa
+    ├── basic_fixed_r2.bam
+    ├── basic_fixed_r2.fa
+    ├── basic_fixed_r3.bam
+    ├── basic_fixed_r3.fa
+    ├── basic_r1.bam
+    ├── basic_r1.log
+    ├── basic_r2.bam
+    ├── basic_r2.log
+    ├── basic_r3.bam
+    ├── basic_r3.log
+    ├── basic_unaligned_r1.fa
+    ├── basic_unaligned_r2.fa
+    ├── basic_unaligned_r3.fa
+
+tree ./TAPIS_result  #result of run_tapis.py
+./TAPIS_result/
+├── assembled.gtf
+├── AS_statistics.txt
+├── graphs
+│   ├── ENSG00000125991.gff
+│   └── ENSG00000133703.gff
+├── novelGenes.csv
+├── novelGenes.fa
+├── novelGraphs
+│   ├── 12_25207997_25225722_-.pdf
+│   ├── 17_64499959_64502038_-.pdf
+│   └── 20_35542066_35557636_+.pdf
+├── polyAFigures
+│   └── ENSG00000125991.png
+└── polyA_summary.csv
+```
 
 
 
