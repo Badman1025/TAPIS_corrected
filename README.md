@@ -1,2 +1,30 @@
 # TAPIS_corrected
 The script `alignPacBio_correction.py` aligns full-length transcripts to the genome based on GMAP. It calls `cleanAlignments.py` (to remove failed alignment segments) and `convertSam.py` (which uses `samtools` for format conversion, sorting, and indexing). The resulting `aligned.bam` file is then input into `run_tapis.py` for analysis of alternative splicing and alternative polyadenylation (APA). However, during actual operation, `alignPacBio.py` encountered issues such as failed script calls and broken pipe errors. Therefore, the script was modified and renamed to `alignPacBio_correction.py`, which can also accept `.fq` files as input.
+
+## 1.alignPacBio_correction.py
+```
+python alignPacBio_correction.py -h
+usage: alignPacBio_correction.py [-h] [-v] [-i ITERATIONS] [-e EDR] [-o OUTDIR] [-p PROCS] [-K MAXINTRON]
+                                 indexesDir indexName reference fasta
+
+Iteratively fix aligned reads using reference genome
+
+positional arguments:
+  indexesDir            Directory to gmap indexes
+  indexName             Name of gmap index
+  reference             Reference sequence
+  fasta                 Reads to align
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -v, --verbose         Verbose mode
+  -i ITERATIONS, --iterations ITERATIONS
+                        Number of alignment iterations, default=3
+  -e EDR, --edr EDR     Edit distance ratio, default=0.10
+  -o OUTDIR, --outdir OUTDIR
+                        Output directory, default=./filtered
+  -p PROCS, --procs PROCS
+                        Number of processors, default=1
+  -K MAXINTRON, --maxIntron MAXINTRON
+                        Maximum intron length for gmap, default=8000
+```
